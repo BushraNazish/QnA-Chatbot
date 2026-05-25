@@ -1,0 +1,15 @@
+google-cloud-documentai
+google-cloud-aiplatform
+google-cloud-storage
+PyMuPDF
+python-docx
+tiktoken
+chardet
+spacy
+en_core_web_sm
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+pydantic
+openai
